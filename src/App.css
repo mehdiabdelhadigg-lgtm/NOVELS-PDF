@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --primary: #023c69;
+  --teal: #009688;
+  --teal-light: #02dac5;
+  --dark: #212121;
+  --white: #ffffff;
+  --grey-bg: #f5f5f5;
+  --grey-light: #eeeeee;
+  --grey-mid: #dddddd;
+  --grey-card: #cfd8dc;
+  --text-main: #212121;
+  --text-secondary: #607d8b;
+  --text-light: #b0bec5;
+  --bgColor-disabled: #212830;
+  --bgColor-neutral-emphasis: #656c76;
+}
+
+body {
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu",
+    "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--bgColor-disabled);
+  color: var(--grey-light);
+  line-height: 1.6;
+}
+
+.navbar {
+  background-color: var(--text-secondary);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  padding: 1rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: center;
+  padding: 0 2rem;
+  margin-bottom: 20px;
+}
+.navbar-title {
+  color: var(--grey-bg);
+  font-size: 1.5rem;
+  font-weight: bold;
+  font-style: italic;
+}
+.home-container {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  width: 100vw;
+  height: 100vh;
+}
+.btn {
+  padding: 1rem;
+  border: none;
+  color: var(--grey-bg);
+}
+.btn-primary {
+  background-color: var(--teal);
+}
+.btn-add {
+  width: 60%;
+  border-radius: 50px;
+  font-size: 15px;
+  margin-top: 20px;
+}
+.novel-card,
+.novel-card-add {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  background-color: var(--bgColor-disabled);
+  color: var(--grey-light);
+  width: inherit;
+  border: none;
+  font-size: 15px;
+  border: solid 1px var(--bgColor-neutral-emphasis);
+}
+.novel-card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.novel-card-image-container {
+  width: 40px;
+  height: inherit;
+}
+.novel-card-volume {
+  font-size: 12px;
+}
+.novel-card-details {
+  padding: 5px;
+}
+.novels-list {
+  width: 100%;
+}
+
+.novel-add-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+.novel-add-content {
+  background-color: var(--bgColor-disabled);
+  border: solid 3px var(--bgColor-neutral-emphasis);
+  border-radius: 8px;
+  width: 80%;
+  height: 80%;
+  overflow-y: auto;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
